@@ -1,0 +1,16 @@
+# Ignore heavy RE artifacts
+rea/
+*.apk
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# SDK do Google Home: cada pessoa baixa o seu, logada no Google
+sdk_google_home/
+
+*.segredo
+qr_ar.png
+smart_hub_app/test/failures/
